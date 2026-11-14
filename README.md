@@ -86,8 +86,12 @@ solver reads: min output 995000000, slippage 50 bp, deadline 1767225600
 
 ## Use it in your project
 
+> **2.0 is not on npm yet.** npm still has `@fabrknt/veil-core` 1.0.3, which has no subpath exports, so the
+> `/box`, `/shamir`, `/payload` and `/orders` imports below fail with it. Until 2.0 is published, build it from
+> this repository (Quickstart above) and depend on `packages/core` locally (for example `npm install ../veil/packages/core`).
+
 ```bash
-npm install @fabrknt/veil-core
+npm install @fabrknt/veil-core   # once 2.0 is published
 ```
 ```typescript
 import { generateEncryptionKeypair, encrypt, decrypt } from '@fabrknt/veil-core/box';
